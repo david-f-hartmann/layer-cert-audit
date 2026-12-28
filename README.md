@@ -1,0 +1,1 @@
+Parses endpoint lists from a TOML config, inspects TLS certificate expiry dates across Docker layer proxies, and prints UTC timestamps in TSV format.
